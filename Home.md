@@ -5,3 +5,13 @@ Welcome to the Curriculum-Vitae wiki!
 参考:
 - [GitHub Pages サイトの公開元を設定する](https://docs.github.com/ja/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 - [masterからmainに変更する（githubのリモート＆ローカルブランチ）branches - Qiita](https://qiita.com/masakinihirota/items/1a657674e609be112fc6)
+
+これにより下記のコードが必要になった、ということらしい。
+
+```
+commitish: main
+```
+
+### LinkeIn への自動通知
+
+Zapier の [この zap](https://zapier.com/editor/207372357/published) を使用。
