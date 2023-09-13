@@ -12,6 +12,6 @@ Welcome to the Curriculum-Vitae wiki!
 commitish: main
 ```
 
-### LinkeIn への自動通知
+### LinkedIn への自動通知
 
 Zapier の [この zap](https://zapier.com/editor/207372357/published) を使用。
