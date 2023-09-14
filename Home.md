@@ -6,8 +6,8 @@ Welcome to the Curriculum-Vitae wiki!
 - [GitHub Pages サイトの公開元を設定する](https://docs.github.com/ja/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 - [masterからmainに変更する（githubのリモート＆ローカルブランチ）branches - Qiita](https://qiita.com/masakinihirota/items/1a657674e609be112fc6)
 
-そういえばこの変更を行ってから `release-drafter` のエラーが発生するようになった。
-調べてみたところ、当該 action はデフォルトブランチが `master` である前提で書かれているとのこと。
+そういえばこの変更を行ってから `release-drafter` のエラーが発生するようになった。  
+後日調べてみたところ、当該 action はデフォルトブランチが `master` である前提で書かれているとのこと。  
 これにより下記のコードが必要になった、ということらしい。
 
 ```
