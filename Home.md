@@ -31,6 +31,10 @@ Zapier の [この zap](https://zapier.com/editor/207372357/published) を使用
 * minor: 既存の職歴への追記・修正など
 * patch: タイポの修正やライブラリアップデートなど、上記以外の変更
 
+### textlint について
+
+[このへん](https://blog.solunita.net/posts/fully-customized-textlint/) を参考にした
+
 ## GitHub Actions
 
 おおむね [テンプレート](https://github.com/kawamataryo/resume-template) どおりなのだが、「手動でタグつけてプッシュする」ってとこだけがわずらわしかったので変更してみた。
