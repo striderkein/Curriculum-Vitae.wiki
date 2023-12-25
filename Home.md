@@ -37,7 +37,7 @@ Zapier の [この zap](https://zapier.com/editor/207372357/published) を使用
 
 ## dependencies
 
-- (markdownlint)[https://github.com/DavidAnson/markdownlint]
+- [markdownlint](https://github.com/DavidAnson/markdownlint)
 
 ## GitHub Actions
 
