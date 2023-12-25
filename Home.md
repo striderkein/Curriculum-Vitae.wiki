@@ -35,6 +35,10 @@ Zapier の [この zap](https://zapier.com/editor/207372357/published) を使用
 
 [このへん](https://blog.solunita.net/posts/fully-customized-textlint/) を参考にした
 
+## dependencies
+
+- (markdownlint)[https://github.com/DavidAnson/markdownlint]
+
 ## GitHub Actions
 
 おおむね [テンプレート](https://github.com/kawamataryo/resume-template) どおりなのだが、「手動でタグつけてプッシュする」ってとこだけがわずらわしかったので変更してみた。
